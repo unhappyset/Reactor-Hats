@@ -263,6 +263,32 @@
 		},
 		{
 			"Main" : {
+				"Hash" : "6d429d77cf8538a418352f2894ee060e",
+				"Address" : "scBme52_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "94f3629889f44f3bf9777bd7b72fc51e",
+				"Address" : "scBme52_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "BOYFRIEND\.XML",
+			"Author" : "アンハッピーセット",
+			"Package" : "Reactor Hats",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
 				"Hash" : "7fb2895d321a165387150bb10987445a",
 				"Address" : "bf_Main.png",
 				"ExIsFront" : False
@@ -278,9 +304,10 @@
 			"IsSkinny" : False,
 			"SeekerCostume" : True,
 			"FPS" : 1,
-			"Name" : "BOYFRIEND\.xml",
+			"Name" : "BOYFRIEND_OLD\.xml",
 			"Author" : "アンハッピーセット",
 			"Package" : "Reactor Hats",
+			"MainItem" : "BOYFRIEND\.XML",
 			"IsUnlockable" : False,
 			"IsLocalizable" : True
 		},
